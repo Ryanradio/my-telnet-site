@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-30 05:00:02 UTC",
+  "last_updated": "2026-12-01 05:00:02 UTC",
   "status": "active",
   "proxy_hostname": "arrive-independent-voip-vector.trycloudflare.com",
   "type": "cloudflare_tunnel",
-  "ip": "3.132.159.158",
+  "ip": "3.137.49.2",
   "port": "26472",
   "hostname": "6.tcp.ngrok.io"
 }
