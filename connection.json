@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-05 05:00:02 UTC",
+  "last_updated": "2026-12-06 05:00:03 UTC",
   "status": "active",
   "proxy_hostname": "store-rush-pmid-charlie.trycloudflare.com",
   "type": "cloudflare_tunnel",
-  "ip": "3.151.41.210",
+  "ip": "3.151.2.98",
   "port": "11116",
   "hostname": "8.tcp.ngrok.io"
 }
